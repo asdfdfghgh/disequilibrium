@@ -1,0 +1,6 @@
+{
+  "name": "AstroChem LSTM",
+  "description": "Web interface for an LSTM-based atmospheric disequilibrium chemistry model (VULCAN surrogate).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
